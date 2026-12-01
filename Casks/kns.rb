@@ -15,6 +15,7 @@ cask "kns" do
   # the app updates itself from GitHub Releases
   auto_updates true
   depends_on arch: :arm64
+  depends_on :macos
 
   app "kns.app"
   binary "#{appdir}/kns.app/Contents/MacOS/kns-mcp"
